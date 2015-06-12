@@ -1,0 +1,1 @@
+The following sections explain how to deploy, install and use WAVSEP, for evaluating the various aspects of web application scanners: technology support, performance, accuracy, coverage and result consistency.
